@@ -12,7 +12,7 @@ I believe science isn't purely objective; rather, it is the subjective facet of 
 
 #### What I'm working on
 
-[![TIE Analysis](https://img.shields.io/badge/TIE%20Analysis-in%20progress-D6336C?style=flat-square)](https://github.com/ara-anandkumar/tie-analysis) [![Active Inference T-Maze](https://img.shields.io/badge/Active%20Inference-T--Maze-E8590C?style=flat-square)](https://github.com/ara-anandkumar/activeinfer-tmaze) [![Radiate/Oscillate](https://img.shields.io/badge/Radiate%2FOscillate-TouchDesigner-0CA678?style=flat-square)](https://github.com/ara-anandkumar/radiate-oscillate) [![MIMIC-IV](https://img.shields.io/badge/MIMIC--IV-Diagnostic%20Delay-1C7ED6?style=flat-square)](https://github.com/ara-anandkumar/bladder-cancer-diagnostic-delay-mimic) [![Study Buddy](https://img.shields.io/badge/CS122-Study%20Buddy-7048E8?style=flat-square)](https://github.com/ara-anandkumar/cs122-study-buddy)
+[![TIE Analysis](https://img.shields.io/badge/TIE%20Analysis-in%20progress-D6336C?style=flat-square)](https://github.com/ara-anandkumar/tie-analysis) [![Active Inference T-Maze](https://img.shields.io/badge/Active%20Inference-T--Maze-E8590C?style=flat-square)](https://github.com/ara-anandkumar/activeinfer-tmaze) [![Radiate/Oscillate](https://img.shields.io/badge/Radiate%2FOscillate-TouchDesigner-0CA678?style=flat-square)](https://github.com/ara-anandkumar/radiate-oscillate) [![MIMIC-IV Diagnostic Delay: done](https://img.shields.io/badge/MIMIC--IV%20Diagnostic%20Delay-done-1C7ED6?style=flat-square)](https://github.com/ara-anandkumar/bladder-cancer-diagnostic-delay-mimic) [![Study Buddy](https://img.shields.io/badge/CS122-Study%20Buddy-7048E8?style=flat-square)](https://github.com/ara-anandkumar/cs122-study-buddy)
 
 #### What I work with
 
